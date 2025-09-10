@@ -1,0 +1,55 @@
+<!DOCTYPE html>  
+
+<html> 
+
+<head>   
+    <title>Formularios</title>
+</head>
+
+<body> 
+    <h1></h1>
+    <p> </p>
+         
+<h2>Formulario de Registro</h2>
+
+<form action="procesar.php" method="post">
+    
+<!-- Campo de texto -->
+<label for="nombre">Nombre:</label>
+<input type="text" id="nombre" name="nombre" required><br><br>
+
+<!-- Campo de correo -->
+<label for="email">Correo electrónico:</label>
+<input type="email" id="email" name="email" required><br><br>
+
+<!-- Campo de contraseña -->
+<label for="password">Contraseña:</label>
+<input type="password" id="password" name="password"><br><br>
+
+<!-- Campo de edad -->
+<label for="edad">Edad:</label>
+<input type="text" id="edad" name="edad"><br><br>
+
+<!-- Campo de ciudad -->
+<label for="ciudad">Ciudad:</label>
+<input type="text" id="ciudad" name="ciudad"><br><br>
+
+<!-- Campo de numero telefonico -->
+<label for="numero">Numero:</label>
+<input type="text" id="numero" name="numero"><br><br>
+
+<!-- Campo de genero -->
+<label for="genero">Genero:</label>
+<input type="text" id="genero" name="genero"><br><br>
+
+<!-- Campo de verficación -->
+<label for="verficación">Verificación:</label>
+<input type="text" id="verificación" name="verficación"><br><br>
+
+<!-- Botón de envío -->
+<input type="submit" value="Enviar">
+</form>
+
+</body>
+
+</html>
